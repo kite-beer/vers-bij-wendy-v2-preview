@@ -36,7 +36,13 @@
  .mobile-cart{position:fixed;left:50%;right:auto;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);margin:0;z-index:30;box-shadow:0 8px 25px #0003}
  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 }
-/* Brand prominence; preserve the existing H1 and prevent cart collision. */
 .header .logo{font-size:clamp(26px,2.8vw,36px);line-height:1.15;min-width:0}
 @media(max-width:650px){.header .logo{font-size:clamp(24px,6.5vw,30px)}.header{flex-wrap:wrap}.header [data-open]{flex-shrink:0}}
 @media(max-width:360px){.header .logo{font-size:24px}}
+/* Review score card under Over Wendy: reflow, readable text and clear focus. */
+.about-review{background:#fff;color:#2b241e;border:1px solid #d7c7b4;border-radius:20px;padding:20px 24px;min-width:0;overflow-wrap:anywhere;line-height:1.6}
+.about-review .badge{display:block;background:transparent;border:0;border-radius:0;padding:0;color:#2b241e;font-size:16px;line-height:1.6;font-weight:800;white-space:normal}
+.about-review small{display:block;margin-top:12px;color:#51483f;font-size:15px;line-height:1.6}
+.about-review a{text-decoration:underline;text-underline-offset:3px;color:#234236;font-weight:700}
+.about-review a:focus-visible{outline:3px solid #a85436;outline-offset:4px;border-radius:3px}
+@media(max-width:480px){.about-review{padding:18px 16px;border-radius:16px}.about-review .badge{font-size:16px}.about-review small{font-size:15px}}
