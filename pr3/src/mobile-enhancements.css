@@ -36,3 +36,7 @@
  .mobile-cart{position:fixed;left:50%;right:auto;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);margin:0;z-index:30;box-shadow:0 8px 25px #0003}
  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 }
+/* Brand prominence; preserve the existing H1 and prevent cart collision. */
+.header .logo{font-size:clamp(26px,2.8vw,36px);line-height:1.15;min-width:0}
+@media(max-width:650px){.header .logo{font-size:clamp(24px,6.5vw,30px)}.header{flex-wrap:wrap}.header [data-open]{flex-shrink:0}}
+@media(max-width:360px){.header .logo{font-size:24px}}
