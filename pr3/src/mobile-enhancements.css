@@ -23,3 +23,14 @@
 .drawer .quantity{flex-wrap:wrap}
 .drawer .total{flex-wrap:wrap;gap:8px}
 .drawer .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center}
+/* Mobile cart reflow: product details first, quantity controls below. */
+@media(max-width:650px){
+ .drawer{left:0;right:0;width:100%;max-width:100%;transform:translateX(105%)}
+ .drawer.open{transform:translateX(0)}
+ .drawer .cart-row{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0}
+ .drawer .cart-row>div{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .drawer .quantity{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;align-self:flex-start;max-width:100%;gap:8px}
+ .drawer-head{gap:10px}
+ .drawer-head>div{min-width:0;overflow-wrap:anywhere}
+ .drawer-head button{flex-shrink:0}
+}
