@@ -1,2 +1,3 @@
-# vers-bij-wendy-v2-preview
-Afzonderlijke openbare testpreview van Vers Bij Wendy 2.0; live demo blijft ongewijzigd
+# Vers Bij Wendy 2.0 preview
+
+Aparte openbare preview-repository. De huidige productie-demo in `kite-beer/vers-bij-wendy-demo` blijft ongewijzigd. HTML staat hier; CSS en JavaScript worden geladen vanaf de feature/v2-design branch van de hoofd-demo via jsDelivr. Publiceer via Settings > Pages > Deploy from a branch > main > /(root). Dit is een concept, geen officiële website. Prijzen en beschikbaarheid moeten worden bevestigd.
